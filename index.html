@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menuiserie en aluminium - Yassin Salek</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background: linear-gradient(135deg, #1e293b, #0f172a);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            width: 100%;
+            max-width: 400px;
+            padding: 30px 20px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            border: 2px solid #cbd5e1;
+        }
+        .title-fr {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #334155;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+        .title-ar {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #0284c7;
+            margin-bottom: 15px;
+        }
+        .name {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #0f172a;
+            background: #e2e8f0;
+            padding: 8px 15px;
+            border-radius: 10px;
+            display: inline-block;
+            margin-bottom: 25px;
+        }
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            padding: 14px;
+            margin-bottom: 12px;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.05rem;
+            font-weight: 600;
+            text-decoration: none;
+            color: white;
+            transition: transform 0.2s, box-shadow 0.2s;
+            cursor: pointer;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        .btn-phone {
+            background-color: #25d366;
+        }
+        .btn-maps {
+            background-color: #ea4335;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="title-fr">Menuiserie en aluminium</div>
+        <div class="title-ar">نجارة الألومنيوم</div>
+        <div class="name">Yassin Salek</div>
+
+        <!-- زر الاتصال بالرقم الأول -->
+        <a href="tel:93122219" class="btn btn-phone">
+            📞 اتصل بالرقم: 93 122 219
+        </a>
+
+        <!-- زر الاتصال بالرقم الثاني -->
+        <a href="tel:24338388" class="btn btn-phone">
+            📞 اتصل بالرقم: 24 338 388
+        </a>
+
+        <!-- زر فتح موقع الخريطة -->
+        <a href="https://www.google.com/maps/@35.684206,10.0792331,41m/data=!3m1!1e3!5m1!1e1?entry=ttu&g_ep=EgoyMDI2MDgxMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="btn btn-maps">
+            📍 موقع الورشة على Google Maps
+        </a>
+    </div>
+
+</body>
+</html>
